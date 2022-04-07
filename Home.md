@@ -8,8 +8,8 @@ Welcome to the vehicle-gps-tracking-system wiki!
 3. MSSQL SERVER
 
 
-Application Architecture Diagram:
-![](https://drive.google.com/file/d/1cHVFoCV7VtWWWgZjzheJjGWEmzGr7nbh/view?usp=sharing)
+**Application Architecture Diagram:**
+![](https://codesource.asia/VTS.jpg)
 
 Code Implementation Structure
 • CQRS
