@@ -7,21 +7,29 @@ Welcome to the vehicle-gps-tracking-system wiki!
 2. Azure Function .Net Core 6
 3. MSSQL SERVER
 
+***
+
 
 **Application Architecture Diagram:**
+
 ![](https://codesource.asia/VTS.jpg)
 
-Code Implementation Structure
-• CQRS
-• Mediator
-• Auto Mapper
-• Fluent Validation
-• Identity
-• JWT token
-• Azure Function
-• Azure Service Bus
-• Entity Framework (MSSQL server for User and Vehicle information storage)
-• Cosmos DB (Vehicle Location with partition key)
+
+***
+
+**Code Implementation Structure**
+* CQRS
+* Mediator
+* Auto Mapper
+* Fluent Validation
+* Identity
+* JWT token
+* Azure Function
+* Azure Service Bus
+* Entity Framework (MSSQL server for User and Vehicle information storage)
+* Cosmos DB (Vehicle Location with partition key)
+
+***
 
 Application Setup and Run Steps by Steps
 • In my submission there is two solution. One “VehicleTrackingSystem.sln” and another “VehicleTrackingSystem.ServiceBusTriggerFunction.sln”
