@@ -1,6 +1,7 @@
 Welcome to the vehicle-gps-tracking-system wiki!
 
 Vehicle Tracking System Implementation Details:
+
 System Requirements:
 • .Net Core 5.0
 • Azure Function .Net Core 6
